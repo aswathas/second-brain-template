@@ -1,0 +1,38 @@
+{
+  "name": "second-brain-template",
+  "version": "1.0.0",
+  "description": "A self-evolving personal wiki with integrated AI that learns your patterns, logs your decisions, and grows smarter over time",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo 'This template requires Hermes or Claude Code to run. See README.md for setup instructions.'"
+  },
+  "keywords": [
+    "second-brain",
+    "personal-wiki",
+    "knowledge-management",
+    "ai-companion",
+    "decision-logging",
+    "self-evolving"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "",
+    "url": ""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "template": {
+    "purpose": "Personal AI-powered wiki template",
+    "features": [
+      "Decision journaling with outcome tracking",
+      "Interaction logging with learnings",
+      "8 thinking frameworks",
+      "Thinking personas",
+      "Scheduled prompts (morning, weekly, monthly)",
+      "Domain adapters for specialized parsing",
+      "Self-evolution through feedback loops"
+    ]
+  }
+}

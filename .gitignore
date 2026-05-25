@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+
+# Personal data (when using this template)
+# Uncomment these if you're using this as your actual second brain:
+# wiki/decisions/*.md
+# wiki/interactions/*.md
+# wiki/dumps/
+# wiki/profile/
+# wiki/periodic/
+# memory.md
+# user.md

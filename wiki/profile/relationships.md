@@ -1,14 +1,27 @@
-# Profile — Relationships
+# Relationships — People Who Matter
 
 ## Key People
 
-- [To be filled]
-- [Example: "Friend: Rahul — from college, still close, we talk about tech and life"]
+{{keyPeople || 'Not specified'}}
 
-## Context
+## Relationship Goals (1 year)
 
-- [How these relationships might inform decisions or context]
+{{relationshipGoals || 'Not specified'}}
+
+## What You Want Your Relationships to Look Like
+
+{{relationshipVision || 'Not specified'}}
+
+## People to Connect With
+
+{{peopleToConnect || 'Not specified'}}
+
+## Relationship Patterns
+
+*How you tend to show up in relationships*
+
+{{relationshipPatterns || 'Not specified'}}
 
 ---
 
-*Updated when significant relationships affect goals or decisions. Last update: 2026-05-24*
+*Last updated: {{date}}*

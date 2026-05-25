@@ -1,21 +1,41 @@
-# Profile — Goals
+# Goals — What You're Working Toward
 
-## Short-term (3-6 months)
+## Overall Vision
 
-- [To be filled]
+*5-10 year picture of success*
 
-## Medium-term (1-2 years)
+{{fiveYearVision || 'Not specified'}}
 
-- [To be filled]
+## Current Goals
 
-## Long-term (3-5 years)
+### Health Goals
+{{healthGoal1 || 'To be defined'}}
+{{healthGoal2 || ''}}
 
-- [To be filled]
+### Career Goals
+{{careerGoal1 || 'To be defined'}}
+{{careerGoal2 || ''}}
 
-## Current Focus
+### Financial Goals
+{{financialGoal1 || 'To be defined'}}
+{{financialGoal2 || ''}}
 
-- [What matters most right now?]
+### Personal Goals
+{{personalGoal1 || 'To be defined'}}
+{{personalGoal2 || ''}}
+
+## Goals in Progress
+
+| Goal | Set Date | Target Date | Status | Notes |
+|------|----------|-------------|--------|-------|
+| {{goalName}} | {{goalSetDate}} | {{goalTarget}} | {{goalStatus}} | {{notes}} |
+
+## Goals You've Dropped
+
+*And why (for context)*
+
+{{droppedGoals || 'None yet'}}
 
 ---
 
-*Updated as goals evolve. Last update: 2026-05-24*
+*Last updated: {{date}}*

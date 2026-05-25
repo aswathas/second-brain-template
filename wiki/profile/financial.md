@@ -1,28 +1,36 @@
-# Profile — Financial
+# Financial — Money & Goals
 
-## Current State
+## Current Situation
 
-- Income: [To be filled]
-- Savings: [To be filled]
-- Debts: [To be filled]
-- Assets: [To be filled]
+{{financialSituation || 'Not specified'}}
 
-## Rules
+## Financial Rules
 
-- [To be filled — your personal rules for financial decisions]
-- [Example: "Never spend more than 20% of savings on a single purchase"]
-- [Example: "Always have 6 months expenses as emergency fund"]
+*Rules you live by with money*
 
-## Goals
+{{financialRules || 'None specified yet'}}
 
-- [To be filled — what is this money for?]
-- [Example: "House down payment in 2 years"]
-- [Example: "Retirement fund target"]
+## Financial Goals
 
-## Decisions to Track
+{{financialGoals || 'Not specified'}}
 
-- [File significant financial decisions here with context and outcome]
+## What You've Learned from Mistakes
+
+{{financialMistakes || 'Not specified'}}
+
+## Current Financial State
+
+- **Income:** {{income || 'Not specified'}}
+- **Savings rate:** {{savingsRate || 'Not specified'}}
+- **Major debts:** {{debts || 'None'}}
+- **Key assets:** {{assets || 'Not specified'}}
+
+## Financial allergies
+
+*Things about money that trigger bad decisions*
+
+{{financialAllergies || 'Not specified'}}
 
 ---
 
-*Updated regularly. Last update: 2026-05-24*
+*Last updated: {{date}}*
